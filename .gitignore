@@ -1,0 +1,85 @@
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.dylib
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+eggs/
+*.egg
+*.whl
+
+# Installer logs
+pip-log.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+
+# pyenv
+.python-version
+
+# pytest
+.pytest_cache/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+htmlcov/
+
+# mypy
+.mypy_cache/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Environment files
+.env
+.env.*
+.local
+instance/
+
+# Sphinx
+docs/_build/
+
+# Node
+node_modules/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+

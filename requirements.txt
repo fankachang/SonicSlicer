@@ -1,0 +1,24 @@
+# SonicSlicer 核心依賴
+# Python 3.11+ 必要（已驗證版本：3.11）
+
+# UI Framework
+PyQt6>=6.6.0
+
+# 音訊處理
+ffmpeg-python>=0.2.0
+numpy>=1.26.0
+scipy>=1.12.0
+pydub>=0.25.1
+noisereduce>=3.0.0
+librosa>=0.10.0
+
+# VAD（語音活動偵測：過濾掌聲、非語音段）
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# 測試
+pytest>=8.0.0
+pytest-qt>=4.4.0
+
+# 打包
+PyInstaller>=6.4.0
